@@ -37,7 +37,7 @@ Note: The dataset is not included in this repository.
 - Creating meaningful data visualizations.
 
 ## Project Files
-
+Power BI Dashboard: [Click Here to Download].(https://drive.google.com/file/d/1FtMhk3-eCsLmtIEYXMYr7vNHXqivFyoY/view?usp=sharing)
 - `Airbnb Dashboard.pbix` – Complete Power BI dashboard.
 - `README.md` – Project documentation.
 
