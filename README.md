@@ -1,32 +1,50 @@
 # Airbnb Data Analysis – Power BI
 
 ## Project Overview
-This project focuses on analyzing Airbnb listing data using Microsoft Power BI. The objective is to explore the dataset, identify trends, and generate meaningful business insights through interactive dashboards.
 
-**Note:** This project was developed as a learning exercise by following a YouTube tutorial. I do not claim ownership of the original project. Through this hands-on experience, I gained practical knowledge of Power BI and data analytics.
+This project focuses on analyzing Airbnb listing data using Microsoft Power BI. The objective is to explore listing trends, analyze ratings and reviews, and generate meaningful insights through interactive dashboards.
 
 ## Tools & Technologies
+
 - Microsoft Power BI
 - Power Query
 - DAX
-- Data Visualization
 - Data Cleaning and Transformation
+- Data Visualization
 
+## Dashboard Overview
+
+The project contains three analytical pages:
+
+- **Overview:** Provides a summary of Airbnb listing data through key performance indicators and visualizations.
+- **Rating Analysis:** Explores Airbnb listing ratings and related patterns.
+- **Reviews Analysis:** Analyzes review trends and reviewer-related information.
+
+## Dataset Information
+
+The dataset used in this project contains Airbnb listing-related information.
+
+**Download Dataset:** [Click Here to Download](https://mavenanalytics.io/data-playground/airbnb-listings-reviews)
+
+Note: The dataset is not included in this repository.
 ## Key Learning Outcomes
+
 - Data cleaning and transformation using Power Query.
 - Understanding data relationships.
 - Creating calculated measures using DAX.
 - Designing interactive dashboards.
 - Analyzing Airbnb listing trends and patterns.
-- Presenting insights through data visualizations.
+- Creating meaningful data visualizations.
 
 ## Project Files
-- `Airbnb Analysis.pbix` – Power BI project file.
-- `Dashboard.png` – Dashboard screenshots.
+
+- `Airbnb Dashboard.pbix` – Complete Power BI dashboard.
 - `README.md` – Project documentation.
 
 ## Acknowledgement
-The original project was learned through a YouTube tutorial. Credit goes to the original creator for the educational guidance and project walkthrough.
+
+This project was developed as part of my hands-on learning journey in Power BI and data analytics. I appreciate the educational resources and guidance that helped me understand the concepts and implementation.
 
 ## Purpose
-This project was created for learning and skill development as part of my journey toward becoming a Data Analyst.
+
+To strengthen practical Power BI skills and develop data analysis capabilities through hands-on project experience.
